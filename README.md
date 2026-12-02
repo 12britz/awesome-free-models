@@ -1,16 +1,18 @@
-# Awesome Free Models [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![Website](https://img.shields.io/badge/Website-awesome--free--models-blue?style=for-the-badge)](https://12britz.github.io/awesome-free-models/)
+# Awesome Free Models
+
+<p align="center">
+  <a href="https://awesome.re"><img src="https://awesome.re/badge-flat.svg" alt="Awesome"></a>
+  <a href="https://12britz.github.io/awesome-free-models/"><img src="https://img.shields.io/badge/Website-awesome--free--models-blue?style=flat-square" alt="Website"></a>
+  <img src="https://img.shields.io/badge/Last%20Updated-December%202%2C%202026-brightgreen?style=flat-square" alt="Last Updated">
+  <img src="https://img.shields.io/badge/Models-55-blue?style=flat-square" alt="Models">
+  <img src="https://img.shields.io/badge/Tools-250-blue?style=flat-square" alt="Tools">
+  <img src="https://img.shields.io/badge/Sections-21-blue?style=flat-square" alt="Sections">
+  <img src="https://img.shields.io/badge/License-CC0-lightgrey?style=flat-square" alt="License">
+  <a href="https://gitgem.org/github/12britz/awesome-free-models"><img src="https://gitgem.org/api/badge/github/12britz/awesome-free-models.svg" alt="GitGem"></a>
+  <a href="https://trendshift.io/repositories/48177" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/48177/daily" alt="Trendshift" width="250" height="55"/></a>
+</p>
 
 > A curated list of free AI models, APIs, and tools you can use without paying a cent.
-
-![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202%2C%202026-brightgreen?style=for-the-badge)
-![Models](https://img.shields.io/badge/Models-55-blue?style=flat-square)
-![Tools](https://img.shields.io/badge/Tools-250-blue?style=flat-square)
-![Sections](https://img.shields.io/badge/Sections-21-blue?style=flat-square)
-![License](https://img.shields.io/badge/License-CC0-lightgrey?style=flat-square)
-[![GitGem](https://gitgem.org/api/badge/github/12britz/awesome-free-models.svg)](https://gitgem.org/github/12britz/awesome-free-models)
-[![Trendshift](https://trendshift.io/api/badge/repositories/48177)](https://trendshift.io/repositories/48177)
-
-<img width="1392" height="322" alt="image" src="https://github.com/user-attachments/assets/70446342-2d70-489f-991d-15f9d935a633" />
 
 ---
 
