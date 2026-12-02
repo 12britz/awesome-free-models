@@ -2,7 +2,7 @@
 
 > A curated list of free AI models, APIs, and tools you can use without paying a cent.
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-November%2022%2C%202026-brightgreen?style=for-the-badge)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202%2C%202026-brightgreen?style=for-the-badge)
 ![Models](https://img.shields.io/badge/Models-55-blue?style=flat-square)
 ![Tools](https://img.shields.io/badge/Tools-250-blue?style=flat-square)
 ![Sections](https://img.shields.io/badge/Sections-21-blue?style=flat-square)
@@ -43,7 +43,7 @@ Running AI shouldn't require a credit card. This list curates genuinely free mod
 
 ## 🧠 Open-Weight Models
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Notable open-weight models you can download and run on your own hardware.
 
@@ -91,7 +91,7 @@ Notable open-weight models you can download and run on your own hardware.
 
 ## 🔌 Free API Providers
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Providers offering free tiers to access models via API — no local hardware required.
 
@@ -158,7 +158,7 @@ Providers offering free tiers to access models via API — no local hardware req
 
 ## 🖼️ Image & Video Generation
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Free, open-weight image and video generation models — run locally or via free APIs.
 
@@ -176,7 +176,7 @@ Free, open-weight image and video generation models — run locally or via free 
 
 ## 🔀 Free API Routers
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Open-source tools that route requests across multiple AI providers — unified API, automatic failover, and cost optimization.
 
@@ -190,7 +190,7 @@ Open-source tools that route requests across multiple AI providers — unified A
 
 ## 💻 Local Inference Tools
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Run models on your own machine — no API keys needed, full privacy.
 
@@ -226,7 +226,7 @@ Run models on your own machine — no API keys needed, full privacy.
 
 ## 💬 AI Chatbot UIs
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Free, open-source web interfaces for chatting with AI models — self-host or use hosted versions.
 
@@ -243,7 +243,7 @@ Free, open-source web interfaces for chatting with AI models — self-host or us
 
 ## 🎵 Audio & Speech Models
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Free, open-weight text-to-speech (TTS), speech-to-text (STT), and voice generation models you can run locally.
 
@@ -259,7 +259,7 @@ Free, open-weight text-to-speech (TTS), speech-to-text (STT), and voice generati
 
 ## 🤖 AI Coding Assistants
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Free tools that integrate AI into your development workflow.
 
@@ -287,7 +287,7 @@ Free tools that integrate AI into your development workflow.
 
 ## 📝 Code Models
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Specialized for code generation, completion, and analysis.
 
@@ -313,7 +313,7 @@ Specialized for code generation, completion, and analysis.
 
 ## 🧬 Embedding Models
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Free, open-weight embedding and reranker models for semantic search, RAG, and text representation.
 
@@ -329,7 +329,7 @@ Free, open-weight embedding and reranker models for semantic search, RAG, and te
 
 ## 🔍 RAG & Vector Databases
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Free tools for building retrieval-augmented generation pipelines — vector storage, embedding search, and document retrieval.
 
@@ -349,7 +349,7 @@ Free tools for building retrieval-augmented generation pipelines — vector stor
 
 ## 🧩 Agentic Frameworks
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Free, open-source frameworks for building AI agents and multi-agent systems.
 
@@ -386,7 +386,7 @@ Free, open-source frameworks for building AI agents and multi-agent systems.
 
 ## 🔧 MCP Servers & Tools
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Model Context Protocol (MCP) servers that connect AI assistants to external tools, data sources, and APIs.
 
@@ -404,7 +404,7 @@ Model Context Protocol (MCP) servers that connect AI assistants to external tool
 
 ## 🎛 Fine-tuning Tools
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Tools to fine-tune free models on your own data — all free and open-source.
 
@@ -422,7 +422,7 @@ Tools to fine-tune free models on your own data — all free and open-source.
 
 ## ✨ Prompt Engineering Tools
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Free tools for testing, managing, and optimizing prompts.
 
@@ -439,7 +439,7 @@ Free tools for testing, managing, and optimizing prompts.
 
 ## 📊 LLM Evaluation & Observability
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Free, open-source tools for tracing, evaluating, and monitoring LLM applications in development and production.
 
@@ -454,7 +454,7 @@ Free, open-source tools for tracing, evaluating, and monitoring LLM applications
 
 ## 📊 Datasets
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Free, open datasets for training, fine-tuning, and evaluating models.
 
@@ -474,7 +474,7 @@ Free, open datasets for training, fine-tuning, and evaluating models.
 
 ## ☁ Model Hosting Platforms
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Free platforms that host models — run inference without downloading anything.
 
@@ -492,7 +492,7 @@ Free platforms that host models — run inference without downloading anything.
 
 ## 📚 Learning Resources
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 Free courses, books, and tutorials for learning AI and LLMs.
 
@@ -513,7 +513,7 @@ Free courses, books, and tutorials for learning AI and LLMs.
 
 ## 🏆 Resources & Leaderboards
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 - [Perplexity](https://www.perplexity.ai/) — Free AI search and research assistant with real-time answers and source citations. **(HTTP 403 at check time; may block automation).**
 - [BenchLM.ai](https://benchlm.ai/) — LLM leaderboard with 508 models across agentic coding, reasoning, knowledge, math, multimodal, instruction following, multilingual, and voice categories. Ranking methodology BenchAlign v5.7; data refreshed daily.
@@ -531,7 +531,7 @@ Free courses, books, and tutorials for learning AI and LLMs.
 
 ## 👥 Communities
 
-> 📅 Last checked: November 14, 2026
+> 📅 Last checked: December 2, 2026
 
 - [Hugging Face Discord](https://hf.co/join/discord) — Model releases, discussions, and community support. *(Link fixed: discord.gg/huggingface invite is no longer valid.)*
 - [r/LocalLLaMA](https://reddit.com/r/LocalLLaMA) — The largest Reddit community for running local LLMs. **(HTTP 403 at check time; may block automation).**
