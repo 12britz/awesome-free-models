@@ -239,6 +239,7 @@ Free, open-source web interfaces for chatting with AI models — self-host or us
 - [Mistral Le Chat](https://chat.mistral.ai/) — Web UI for Mistral Large 3, Medium 3.5, and Codestral; multimodal input (images, code). Free tier with rate‑limited calls (≈2 RPM, 500 K tokens / month). No credit‑card required. **(HTTP 403 at check time; may block automation).**
 - [Google AI Studio Chat](https://aistudio.google.com/) — Direct chat interface for Gemini 3.5 Flash & Gemini 2.5 Pro; multimodal (image + text) and code‑execution blocks. Same free limits as AI Studio API (15 RPM, 1 500 tokens / day).
 - [OpenCode (GitHub‑hosted)](https://github.com/opencode-ai/opencode) — IDE‑style coding assistant that can be pointed at any free API (Groq, Google AI Studio, OpenRouter). Free backend integration; supports file editing, terminal commands, multi‑turn conversations. **⚠️ Repo archived (read-only, last commit Sep 18, 2025); the active project now lives at opencode.ai.**
+- [Quock](https://www.quock.app/?utm_source=awesome-free-models&utm_medium=github&utm_campaign=quock) — Free, open-source iPhone app for chatting with Ollama Cloud models, works with the free Ollama Cloud plan. Streaming replies, image and file attachments, web search. MIT. [GitHub](https://github.com/matteocelani/quock)
 
 ---
 
