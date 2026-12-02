@@ -8,6 +8,7 @@
 ![Sections](https://img.shields.io/badge/Sections-21-blue?style=flat-square)
 ![License](https://img.shields.io/badge/License-CC0-lightgrey?style=flat-square)
 [![GitGem](https://gitgem.org/api/badge/github/12britz/awesome-free-models.svg)](https://gitgem.org/github/12britz/awesome-free-models)
+[![Trendshift](https://trendshift.io/api/badge/repositories/48177)](https://trendshift.io/repositories/48177)
 
 <img width="1392" height="322" alt="image" src="https://github.com/user-attachments/assets/70446342-2d70-489f-991d-15f9d935a633" />
 
