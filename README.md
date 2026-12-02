@@ -12,7 +12,9 @@
   <a href="https://trendshift.io/repositories/48177" target="_blank" rel="noopener noreferrer">Trendshift</a>
 </p>
 
-> A curated list of free AI models, APIs, and tools you can use without paying a cent.
+<img width="1314" height="337" alt="image" src="https://github.com/user-attachments/assets/69e32b53-3458-4974-bdba-101e0991d622" />
+
+
 
 ---
 
