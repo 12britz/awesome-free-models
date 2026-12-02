@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Sections-21-blue?style=flat-square" alt="Sections">
   <img src="https://img.shields.io/badge/License-CC0-lightgrey?style=flat-square" alt="License">
   <a href="https://gitgem.org/github/12britz/awesome-free-models"><img src="https://gitgem.org/api/badge/github/12britz/awesome-free-models.svg" alt="GitGem"></a>
-  <a href="https://trendshift.io/repositories/48177" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/48177/daily" alt="Trendshift" width="250" height="55"/></a>
+  <a href="https://trendshift.io/repositories/48177" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/48177" alt="Trendshift" width="250" height="55"/></a>
 </p>
 
 > A curated list of free AI models, APIs, and tools you can use without paying a cent.
