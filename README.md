@@ -226,6 +226,7 @@ Run models on your own machine — no API keys needed, full privacy.
 - [MTPLX](https://github.com/youssofal/MTPLX) — **2.5K★.** Native MTP speculative decoding on Apple Silicon — ~2x faster decode with no external drafter. Mac app + CLI, OpenAI/Anthropic compatible server. Auto-tunes draft depth per machine. Apache 2.0.
 - [TensorSharp](https://github.com/zhongkaifu/TensorSharp) — Native .NET LLM inference engine and agent runtime for GGUF models. CUDA/Metal/Vulkan backends, multimodal support, Ollama/OpenAI-compatible APIs. BSD-3-Clause, free, runs fully locally.
 - [Off Grid AI Desktop](https://getoffgridai.co/) — Private desktop app for macOS, Windows and Linux: chat with local GGUF models, generate images and video, search your files, use MCP tools, Whisper speech-to-text, and an OpenAI-compatible local API. No account. AGPL-3.0 core is free; optional Pro is a one-time payment. [GitHub](https://github.com/off-grid-ai/OGAD)
+- [Mode VC Radar MCP](https://modevc.com/api/mcp) — Read-only venture capital & AI market research MCP server (39 empirical AI charts, 3,650 VC firms, SEC Form D filings, and 18 founder financial calculators; free Streamable HTTP at https://modevc.com/api/mcp).
 
 ---
 
