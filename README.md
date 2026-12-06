@@ -94,6 +94,8 @@ Notable open-weight models you can download and run on your own hardware.
 
 ## 🔌 Free API Providers
 
+- [AetherComputee](https://aethercomputee.com/) — **5+ free models** — 5M free tokens/day (50M/month) + 20 free req/day on `claude-fable-5.2`, no credit card required. OpenAI (`/v1`) and Anthropic (`/v1/messages`) compatible API (`https://api.aethercomputee.com/v1`) with 200K context / 128K max output, including DeepSeek V4.1 Flash, GLM 5.3 Flash, MiMo 2.6 Flash, GPT-6 Luna, and Claude Fable 5.2.
+
 > 📅 Last checked: December 2, 2026
 
 Providers offering free tiers to access models via API — no local hardware required.
