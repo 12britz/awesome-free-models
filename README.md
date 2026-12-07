@@ -480,6 +480,7 @@ Free, open datasets for training, fine-tuning, and evaluating models.
 - [No Robots (Hugging Face)](https://huggingface.co/datasets/HuggingFaceH4/no_robots) — 10k high-quality human-written instructions. Apache 2.0.
 - [MMLU / GSM8K](https://huggingface.co/datasets) — Standard benchmarks for evaluation.
 - [CodeAlchemy (IBM)](https://research.ibm.com/blog/code-alchemy-for-synthetic-code) — **Jul 2026.** ~1T tokens of synthetic code across 15 languages. Includes 1.3M code+execution-trace pairs. Permissive license.
+- [RealTest Online Tool Benchmarks](https://huggingface.co/datasets/realtest-org/online-tool-benchmarks) — **Dec 2026.** 656 native-artifact benchmark assessments and verified free-tier/pricing records across 534 online AI and web utility tools spanning 53 scored tasks (OCR, ASR, TTS, background removal, upscaling, PDF conversion, vectorization), with fixed-fixture output metrics and server latency. CC-BY-4.0. [Dataset & JSON/CSV](https://realtest.org/data/) · [GitHub](https://github.com/realtest-org/online-tool-benchmarks)
 
 ---
 
