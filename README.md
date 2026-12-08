@@ -542,6 +542,7 @@ Free courses, books, and tutorials for learning AI and LLMs.
 - [FreeLLM.net](https://freellm.net/) — Directory of 505+ free AI models from 30+ providers (Google, Groq, NVIDIA, OpenRouter, and more) with live daily verification. One-click config for Claude Code, Cursor, Codex, and any OpenAI-compatible tool. Free encrypted key vault; filters for no-credit-card and no-phone-verification providers. Companion list: [awesome-freellm-apis](https://github.com/open-free-llm-api/awesome-freellm-apis) (3.4K★). **Note: still lists some retired providers (e.g., GitHub Models was retired Jul 30, 2026) — cross-check before relying.**
 - [Ollama Library](https://ollama.com/library) — Browse models available for one-command local setup.
 - [Free LLM API Hub](https://freellmapihub.com/) - Dated, sourced dataset of 60+ free-tier and trial-credit AI model APIs with no-card and commercial-use filters and a no-auth JSON API. [GitHub](https://github.com/pacocartones/free-llm-api-hub)
+- [AI Welfare Hub](https://github.com/wynx1123/ai-welfare-hub) — Free, MIT-licensed directory of community AI API gateways and credit offers, with daily public-endpoint checks and disclosed referral conditions. Chinese provider notes with an English overview; individual services may have eligibility limits or paid plans.
 
 ---
 
