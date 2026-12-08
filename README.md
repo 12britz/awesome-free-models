@@ -175,6 +175,8 @@ Free, open-weight image and video generation models — run locally or via free 
 - [Veida AI](https://veida.ai/) — **Unlimited free AI image generator.** Sign in with Google to make pictures and edit your own photos on Veida AI Image v1 with no limit and no card. Browser-based text-to-image generation and natural-language photo editing with HTTP API, multi-language SDKs, and MCP server support. [GitLab](https://gitlab.com/sweaterswo/veida-sdks)
 - [OpenImageGen (Hugging Face)](https://huggingface.co/spaces/OpenImageGen/OpenImageGen) — Free, open-source image generation playground. Supports multiple community models via diffusers. Apache 2.0. **Note: login/auth may be required (HTTP 401 at check time).**
 - [FLUX Video Edit (Black Forest Labs)](https://bfl.ai/) — **Sep 2026.** Prompt-based video editing: add, remove, or replace objects/characters, rebuild the setting, edit on-screen text, change colors/materials, translate dialogue with lip sync. Preserves source duration, aspect ratio, and audio. Source clips up to 15s / 50 MiB. Available via OpenRouter (paid per second).
+
+- [FrameSprite](https://www.framesprite.com/) — **30 free sign-up credits (no credit card required)** for AI 2D game sprite sheet and animation generation from a single image, plus permanent free browser-based Sprite Sheet & Tilemap tools with no login required.
 - [ComfyUI](https://github.com/Comfy-Org/ComfyUI) — **135K★.** Node-based image and video generation UI. Run FLUX, Stable Diffusion, and more locally. GPL-3.0.
 
 ---
