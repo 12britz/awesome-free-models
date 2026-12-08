@@ -410,6 +410,8 @@ Model Context Protocol (MCP) servers that connect AI assistants to external tool
 - [LogBrew MCP](https://github.com/LogBrewCo/mcp) — Hosted MCP server for error tracking (`https://logbrew.co/mcp`, OAuth). AI assistants read issues, stack traces, logs, and traces from the projects you approve. Free tier with 100K errors and 50 GB of logs a month, no credit card needed. Apache 2.0.
 - [OpenRouter LLM Pricing MCP](https://github.com/theluckystrike/openrouter-llm-pricing-mcp) - Zero-key MCP server for querying live OpenRouter free and paid LLM pricing, context lengths, and model catalogs. MIT license.
 
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) — Free, MIT-licensed zero-key hosted Streamable HTTP docs MCP server (`https://imbawallet.com/mcp/docs`, stdio `npx -y @imba_wallet/agent-mcp-docs@0.1.5`) plus companion Ed25519 prepaid spend-only MCP (`https://imbawallet.com/mcp/spend`, zero crypto-withdrawal endpoints) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards.
+
 ---
 
 ## 🎛 Fine-tuning Tools
