@@ -409,6 +409,7 @@ Model Context Protocol (MCP) servers that connect AI assistants to external tool
 - [Sequential Thinking MCP](https://github.com/anthropic-ai/claude-code/blob/main/claude_code/utils/thinking/README.md) — Built-in MCP server in Claude Code. Structured reasoning with step-by-step thinking. MIT license.
 - [LogBrew MCP](https://github.com/LogBrewCo/mcp) — Hosted MCP server for error tracking (`https://logbrew.co/mcp`, OAuth). AI assistants read issues, stack traces, logs, and traces from the projects you approve. Free tier with 100K errors and 50 GB of logs a month, no credit card needed. Apache 2.0.
 - [OpenRouter LLM Pricing MCP](https://github.com/theluckystrike/openrouter-llm-pricing-mcp) - Zero-key MCP server for querying live OpenRouter free and paid LLM pricing, context lengths, and model catalogs. MIT license.
+- [Mint MCP Server](https://mint.gg/3d-mcp-server) — Hosted Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`, OAuth) for generating, revising, and downloading PBR 3D GLB models from Claude, Cursor, Codex, and ChatGPT. Includes 5,000 free starter Credits (no credit card required), 8,500+ free CC0 3D models, and free local browser 3D viewers/converters. [GitHub](https://github.com/mintdotgg/mint-agent-skills)
 
 ---
 
