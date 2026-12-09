@@ -156,6 +156,7 @@ Providers offering free tiers to access models via API — no local hardware req
 - [Nscale](https://console.nscale.com/) — **2 free models** — Free tier (registration only) with Llama 3.3 70B and DeepSeek-R1-Distill-70B. 128K context. OpenAI-compatible.
 - [OrcaRouter](https://www.orcarouter.ai/offers) — **4 free models** — DeepSeek V4 Pro, DeepSeek V4 Flash, Qwen3.8 27B, and Tencent Hy3 at $0 per token, plus an `orcarouter/free` alias that auto-routes across the free lineup. OpenAI-, Anthropic-, and Gemini-compatible endpoints. No credit card and no trial expiry. The same page also gives away free vouchers for frontier models — e.g. $10 (~5M tokens) on Grok 4.5 — plus student programs and partner-hackathon credit, browsable without an account; each card shows its own terms and flags any card requirement.
 - [TypeSafe (Jev)](https://typesafe.ai/) — Structured decision models (System One family) that return a typed choice instead of free-form text, for routing and classification inside applications. **Free output tokens** on OpenRouter (`typesafe/jev-latest`); 32K context.
+- [NovAI (AI API Pro)](https://aiapi-pro.com/register) — **5 free models** — Free tier: glm-4.7-flash, glm-4.6v-flash, glm-4.1v-thinking-flash, cogview-3-flash and cogvideox-flash at no cost, **10 requests/day per account** on never-topped-up accounts. **$2 signup credit, no credit card required.** OpenAI-compatible gateway with 119 models total (5 free, the other 114 pay-per-token at 0% platform markup).
 
 ---
 
