@@ -290,6 +290,7 @@ Free tools that integrate AI into your development workflow.
 - [CodeWhale](https://github.com/Hmbown/CodeWhale) — **2026.** Terminal coding agent with 41K+ stars. 30+ providers, local models via Ollama/vLLM. TUI, headless mode, web UI. MIT license.
 - [nanobot (HKUDS)](https://github.com/HKUDS/nanobot) — **2026.** Open-source, ultra-lightweight personal AI agent with WebUI, chat channels, MCP, memory, and scheduling. 48.6K★. MIT.
 - [MiMoCode (Xiaomi)](https://github.com/XiaomiMiMo/MiMo-Code) — **Jun 2026.** Terminal-native coding agent with persistent memory, subagent orchestration, and goal-driven autonomous loops. 13.5K★. MIT.
+- [freevibe](https://github.com/htsecurity/freevibe) — **Dec 2026.** Open-source terminal coding agent that starts on free models with no account, key or card; local models via Ollama (`/local`), screen-reader plain mode, custom slash commands. MIT. [GitHub](https://github.com/htsecurity/freevibe)
 
 ---
 
