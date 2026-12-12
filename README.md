@@ -409,6 +409,7 @@ Model Context Protocol (MCP) servers that connect AI assistants to external tool
 - [Sequential Thinking MCP](https://github.com/anthropic-ai/claude-code/blob/main/claude_code/utils/thinking/README.md) — Built-in MCP server in Claude Code. Structured reasoning with step-by-step thinking. MIT license.
 - [LogBrew MCP](https://github.com/LogBrewCo/mcp) — Hosted MCP server for error tracking (`https://logbrew.co/mcp`, OAuth). AI assistants read issues, stack traces, logs, and traces from the projects you approve. Free tier with 100K errors and 50 GB of logs a month, no credit card needed. Apache 2.0.
 - [OpenRouter LLM Pricing MCP](https://github.com/theluckystrike/openrouter-llm-pricing-mcp) - Zero-key MCP server for querying live OpenRouter free and paid LLM pricing, context lengths, and model catalogs. MIT license.
+- [AutoCat MCP](https://github.com/ij8055563-wq/auto-cat/tree/main/mcp) - Free Solana MCP server for Claude Desktop, Cursor and Windsurf: reads any token by ticker or mint address (price, market cap, liquidity, holders, mint/freeze authority, RugCheck score) and decodes 50 common Solana errors with fixes. Zero dependencies, no API key, no wallet, read-only. MIT license.
 
 ---
 
