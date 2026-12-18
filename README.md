@@ -409,6 +409,8 @@ Model Context Protocol (MCP) servers that connect AI assistants to external tool
 - [Sequential Thinking MCP](https://github.com/anthropic-ai/claude-code/blob/main/claude_code/utils/thinking/README.md) — Built-in MCP server in Claude Code. Structured reasoning with step-by-step thinking. MIT license.
 - [LogBrew MCP](https://github.com/LogBrewCo/mcp) — Hosted MCP server for error tracking (`https://logbrew.co/mcp`, OAuth). AI assistants read issues, stack traces, logs, and traces from the projects you approve. Free tier with 100K errors and 50 GB of logs a month, no credit card needed. Apache 2.0.
 - [OpenRouter LLM Pricing MCP](https://github.com/theluckystrike/openrouter-llm-pricing-mcp) - Zero-key MCP server for querying live OpenRouter free and paid LLM pricing, context lengths, and model catalogs. MIT license.
+- [The Face Report MCP](https://thefacereport.com/plugin) — Free read-only hosted Streamable HTTP MCP server (`https://thefacereport.com/api/mcp`, no auth, no photo upload) for classifying face shapes from four observations, recommending hairstyles, glasses, and beards, and querying statistics from 2M+ analyses. Companion CC BY 4.0 facial norms dataset on [GitHub](https://github.com/TaroSchenker/facial-measurement-norms).
+- [Taro's Tarot Card Data MCP](https://github.com/TaroSchenker/tarot-card-data) — Zero-key hosted Streamable HTTP (`https://tarostarot.com/api/tarot-card-data/mcp`) and offline stdio (`node mcp/server.mjs`) MCP server for all 78 tarot cards: card lookup, suit/element/yes-no filtering, 1–10 card draws, and UTC daily card with public-domain 1909 Rider-Waite-Smith images. CC BY 4.0.
 
 ---
 
