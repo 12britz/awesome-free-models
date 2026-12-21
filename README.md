@@ -5,7 +5,7 @@
   <a href="https://12britz.github.io/awesome-free-models/"><img src="https://img.shields.io/badge/Website-awesome--free--models-blue?style=flat-square" alt="Website"></a>
   <img src="https://img.shields.io/badge/Last%20Updated-December%2021%2C%202026-brightgreen?style=flat-square" alt="Last Updated">
   <img src="https://img.shields.io/badge/Models-39-blue?style=flat-square" alt="Models">
-  <img src="https://img.shields.io/badge/Tools-281-blue?style=flat-square" alt="Tools">
+  <img src="https://img.shields.io/badge/Tools-294-blue?style=flat-square" alt="Tools">
   <img src="https://img.shields.io/badge/Sections-21-blue?style=flat-square" alt="Sections">
   <img src="https://img.shields.io/badge/License-CC0-lightgrey?style=flat-square" alt="License">
   <a href="https://gitgem.org/github/12britz/awesome-free-models"><img src="https://gitgem.org/api/badge/github/12britz/awesome-free-models.svg" alt="GitGem"></a>
