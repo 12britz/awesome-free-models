@@ -409,6 +409,7 @@ Model Context Protocol (MCP) servers that connect AI assistants to external tool
 - [Sequential Thinking MCP](https://github.com/anthropic-ai/claude-code/blob/main/claude_code/utils/thinking/README.md) — Built-in MCP server in Claude Code. Structured reasoning with step-by-step thinking. MIT license.
 - [LogBrew MCP](https://github.com/LogBrewCo/mcp) — Hosted MCP server for error tracking (`https://logbrew.co/mcp`, OAuth). AI assistants read issues, stack traces, logs, and traces from the projects you approve. Free tier with 100K errors and 50 GB of logs a month, no credit card needed. Apache 2.0.
 - [OpenRouter LLM Pricing MCP](https://github.com/theluckystrike/openrouter-llm-pricing-mcp) - Zero-key MCP server for querying live OpenRouter free and paid LLM pricing, context lengths, and model catalogs. MIT license.
+- [Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com) — Zero-auth remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`) with 5 read-only clinical tools: 8-language health search, 2-level medical knowledge graph, and 37 clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c). Free, no signup or API key required. CC BY 4.0.
 
 ---
 
