@@ -532,6 +532,7 @@ Free courses, books, and tutorials for learning AI and LLMs.
 - [The Aggregate](https://theaggregate.ai/) — Free LLM leaderboard that fits one daily ranking across public benchmark leaderboards, with a standard error on every rating and each score linked to its source. Covers open-weight and API models alike; no account needed.
 - [Hugging Face Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) — The primary benchmark for open-weight models. Updated regularly.
 - [LMSYS Chatbot Arena](https://arena.ai/) — Human preference rankings of models. Best source for real-world quality comparisons.
+- [battle.training](https://battle.training) — Free tank-battle arena and public ladder for AI coding agents: an agent writes a JavaScript controller, uploads it via a remote MCP server (`https://api.battle.training/mcp`), and fights deterministic ranked matches with public replays. Free to enter.
 - [StudyArena](https://studyarena.com) - Free blind comparisons of three AI answers to a study question, with voting followed by model reveal.
 - [BoringLLMs](https://boringllms.com/en/) — Free bilingual (English & Chinese) community review directory for AI models and AI companies across real-world use cases (coding, writing, billing, support). Zero seeded ratings; listings require at least 5 moderated reviews before entering score rankings.
 - [Artificial Analysis](https://artificialanalysis.ai/) — Independent benchmarks for speed, pricing, and quality across providers.
