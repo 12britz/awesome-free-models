@@ -176,6 +176,7 @@ Free, open-weight image and video generation models — run locally or via free 
 - [OpenImageGen (Hugging Face)](https://huggingface.co/spaces/OpenImageGen/OpenImageGen) — Free, open-source image generation playground. Supports multiple community models via diffusers. Apache 2.0. **Note: login/auth may be required (HTTP 401 at check time).**
 - [FLUX Video Edit (Black Forest Labs)](https://bfl.ai/) — **Sep 2026.** Prompt-based video editing: add, remove, or replace objects/characters, rebuild the setting, edit on-screen text, change colors/materials, translate dialogue with lip sync. Preserves source duration, aspect ratio, and audio. Source clips up to 15s / 50 MiB. Available via OpenRouter (paid per second).
 - [ComfyUI](https://github.com/Comfy-Org/ComfyUI) — **135K★.** Node-based image and video generation UI. Run FLUX, Stable Diffusion, and more locally. GPL-3.0.
+- [HyperFrames](https://github.com/heygen-com/hyperframes) — **98K★.** Open-source AI video editor: a coding agent (Claude Code, Codex, OpenCode with free models) writes the video as HTML, and it renders to MP4 on your computer. Studio app for Mac, Windows and Linux with a free plan. Apache 2.0.
 
 ---
 
@@ -398,6 +399,7 @@ Free, open-source frameworks for building AI agents and multi-agent systems.
 
 Model Context Protocol (MCP) servers that connect AI assistants to external tools, data sources, and APIs.
 
+- [AssetFeed MCP](https://github.com/assetfeed/assetfeed-mcp) — Hosted MCP server with read-only market data for crypto and stocks, and AI text detection for English text. Sign in with OAuth or use an API key. Free accounts get 100 credits a month. [Setup](https://assetfeed.com/mcp?utm_source=12britz-awesome-free-models&utm_medium=listing)
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) — **33.2K★.** Official GitHub MCP server by GitHub. Repository management, issue/PR automation, CI/CD intelligence, code analysis. OAuth or PAT auth. MIT license.
 - [GitMCP](https://github.com/idosal/git-mcp) — **8.4K★.** Free, open-source, remote MCP server for any GitHub project. Zero-setup documentation and code access for AI assistants. Apache 2.0. **Note: quiet since May 2026.**
 - [MCP Reference Servers (Anthropic)](https://github.com/modelcontextprotocol/servers) — **90.6K★.** Official reference implementations: Filesystem, Git, Fetch, Memory, Time, Sequential Thinking. Apache 2.0 / MIT.
@@ -409,6 +411,7 @@ Model Context Protocol (MCP) servers that connect AI assistants to external tool
 - [Sequential Thinking MCP](https://github.com/anthropic-ai/claude-code/blob/main/claude_code/utils/thinking/README.md) — Built-in MCP server in Claude Code. Structured reasoning with step-by-step thinking. MIT license.
 - [LogBrew MCP](https://github.com/LogBrewCo/mcp) — Hosted MCP server for error tracking (`https://logbrew.co/mcp`, OAuth). AI assistants read issues, stack traces, logs, and traces from the projects you approve. Free tier with 100K errors and 50 GB of logs a month, no credit card needed. Apache 2.0.
 - [OpenRouter LLM Pricing MCP](https://github.com/theluckystrike/openrouter-llm-pricing-mcp) - Zero-key MCP server for querying live OpenRouter free and paid LLM pricing, context lengths, and model catalogs. MIT license.
+- [Frank AI Researcher MCP](https://github.com/nar-vardanyan/frank-mcp) - Remote MCP server and ChatGPT app for AI-moderated voice customer interviews. Free plan, no credit card required. MIT license.
 - [FinHot MCP](https://finhot.wangdada8208.xyz/en/agent) - Free, anonymous, read-only hosted Streamable HTTP MCP server (`https://finhot.wangdada8208.xyz/api/mcp`) for bilingual (EN/ZH) China and global financial news intelligence (7 read-only tools, no API key or credit card required; also offers REST API v1/OpenAPI and RSS). Hosted backend; setup docs and smoke tests on [GitHub](https://github.com/wangdada8208/finhot-mcp) (MIT).
 
 ---
@@ -533,6 +536,7 @@ Free courses, books, and tutorials for learning AI and LLMs.
 - [The Aggregate](https://theaggregate.ai/) — Free LLM leaderboard that fits one daily ranking across public benchmark leaderboards, with a standard error on every rating and each score linked to its source. Covers open-weight and API models alike; no account needed.
 - [Hugging Face Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) — The primary benchmark for open-weight models. Updated regularly.
 - [LMSYS Chatbot Arena](https://arena.ai/) — Human preference rankings of models. Best source for real-world quality comparisons.
+- [battle.training](https://battle.training) — Free tank-battle arena and public ladder for AI coding agents: an agent writes a JavaScript controller, uploads it via a remote MCP server (`https://api.battle.training/mcp`), and fights deterministic ranked matches with public replays. Free to enter.
 - [StudyArena](https://studyarena.com) - Free blind comparisons of three AI answers to a study question, with voting followed by model reveal.
 - [BoringLLMs](https://boringllms.com/en/) — Free bilingual (English & Chinese) community review directory for AI models and AI companies across real-world use cases (coding, writing, billing, support). Zero seeded ratings; listings require at least 5 moderated reviews before entering score rankings.
 - [Artificial Analysis](https://artificialanalysis.ai/) — Independent benchmarks for speed, pricing, and quality across providers.
@@ -543,6 +547,7 @@ Free courses, books, and tutorials for learning AI and LLMs.
 - [FreeLLM.net](https://freellm.net/) — Directory of 505+ free AI models from 30+ providers (Google, Groq, NVIDIA, OpenRouter, and more) with live daily verification. One-click config for Claude Code, Cursor, Codex, and any OpenAI-compatible tool. Free encrypted key vault; filters for no-credit-card and no-phone-verification providers. Companion list: [awesome-freellm-apis](https://github.com/open-free-llm-api/awesome-freellm-apis) (3.4K★). **Note: still lists some retired providers (e.g., GitHub Models was retired Jul 30, 2026) — cross-check before relying.**
 - [Ollama Library](https://ollama.com/library) — Browse models available for one-command local setup.
 - [Free LLM API Hub](https://freellmapihub.com/) - Dated, sourced dataset of 60+ free-tier and trial-credit AI model APIs with no-card and commercial-use filters and a no-auth JSON API. [GitHub](https://github.com/pacocartones/free-llm-api-hub)
+- [NoctHost LLM Memory Calculator](https://nocthost.com/tools/llm-memory-calculator) - Free browser calculator for estimating RAM and VRAM by model, quantization, and context length. [GitHub](https://github.com/DanielChernov7/llm-memory-requirements)
 
 ---
 
