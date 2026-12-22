@@ -413,6 +413,8 @@ Model Context Protocol (MCP) servers that connect AI assistants to external tool
 - [OpenRouter LLM Pricing MCP](https://github.com/theluckystrike/openrouter-llm-pricing-mcp) - Zero-key MCP server for querying live OpenRouter free and paid LLM pricing, context lengths, and model catalogs. MIT license.
 - [Frank AI Researcher MCP](https://github.com/nar-vardanyan/frank-mcp) - Remote MCP server and ChatGPT app for AI-moderated voice customer interviews. Free plan, no credit card required. MIT license.
 
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) — Free, MIT-licensed zero-key hosted Streamable HTTP docs MCP server (`https://imbawallet.com/mcp/docs`, stdio `npx -y @imba_wallet/agent-mcp-docs@0.1.5`) plus companion Ed25519 prepaid spend-only MCP (`https://imbawallet.com/mcp/spend`, zero crypto-withdrawal endpoints) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards.
+
 ---
 
 ## 🎛 Fine-tuning Tools
