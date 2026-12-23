@@ -351,6 +351,7 @@ Free tools for building retrieval-augmented generation pipelines — vector stor
 - [txtai](https://neuml.github.io/txtai/) — AI-powered semantic search and RAG in a single Python package. [GitHub](https://github.com/neuml/txtai)
 - [R2R (SciPhi)](https://github.com/SciPhi-AI/R2R) — Production-ready RAG engine with API, user management, and observability. **Note: Largely dormant — last release Jun 2025, last commit Nov 2025. Consider Dify or LangGraph instead.**
 - [Docling (IBM)](https://www.docling.ai/) — Document understanding and conversion for RAG pipelines. Extracts PDFs, images, and more. [GitHub](https://github.com/docling-project/docling)
+- [ReadAnyDoc](https://readanydoc.com/) — Turns PDFs, scans, and Office files into Markdown, tables, or schema fields with page positions. Free with a local vision model (Ollama, vLLM); the default Claude model needs your own paid API key. [GitHub](https://github.com/arpitpatel25/ReadAnyDoc)
 - [Unstructured.io](https://unstructured.io/) — Preprocessing toolkit for documents (PDF, HTML, Word) for RAG pipelines. Free tier available.
 - [GraphRAG (Microsoft)](https://github.com/microsoft/graphrag) — Modular graph-based RAG pipeline. Extracts a knowledge graph from unstructured text via LLM prompting, then answers over it with community-summarization for better global/abstractive queries than vector-only RAG. MIT license. [GitHub](https://github.com/microsoft/graphrag)
 
