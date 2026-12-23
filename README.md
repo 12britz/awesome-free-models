@@ -177,6 +177,7 @@ Free, open-weight image and video generation models — run locally or via free 
 - [FLUX Video Edit (Black Forest Labs)](https://bfl.ai/) — **Sep 2026.** Prompt-based video editing: add, remove, or replace objects/characters, rebuild the setting, edit on-screen text, change colors/materials, translate dialogue with lip sync. Preserves source duration, aspect ratio, and audio. Source clips up to 15s / 50 MiB. Available via OpenRouter (paid per second).
 - [ComfyUI](https://github.com/Comfy-Org/ComfyUI) — **135K★.** Node-based image and video generation UI. Run FLUX, Stable Diffusion, and more locally. GPL-3.0.
 - [HyperFrames](https://github.com/heygen-com/hyperframes) — **98K★.** Open-source AI video editor: a coding agent (Claude Code, Codex, OpenCode with free models) writes the video as HTML, and it renders to MP4 on your computer. Studio app for Mac, Windows and Linux with a free plan. Apache 2.0.
+- [SpriteSheetGen Free Sprite Sheet Tools](https://spritesheetgen.com/sprite-sheet-to-gif/) — **Free browser 2D sprite sheet converters (no signup).** Convert transparent PNG sprite sheets to animated GIFs, pack [GIFs to sprite sheets](https://spritesheetgen.com/gif-to-sprite-sheet/), or extract [video to sprite sheets](https://spritesheetgen.com/video-to-sprite-sheet/) locally in the browser; also includes an MIT-licensed CLI & MCP server for offline GIF export. [GitHub](https://github.com/terror668/spritesheetgen)
 
 ---
 
