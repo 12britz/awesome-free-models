@@ -463,6 +463,7 @@ Free, open-source tools for tracing, evaluating, and monitoring LLM applications
 - [TruLens](https://github.com/truera/trulens) — **3.6K★.** Agent-specific evaluations (7 purpose-built evaluators). OpenTelemetry tracing, MCP support, batch and inline evaluation. MIT. **Note: org renamed `TruEra` → `truera`; old URLs still redirect.**
 - [OpenLLMetry (Traceloop)](https://github.com/traceloop/openllmetry) — **7.5K★.** OpenTelemetry-based LLM observability. Send traces to any OTLP-compatible backend. Apache 2.0.
 - [Arize AI Phoenix Evals](https://arize.com/llm-eval/) — Open-source evaluation toolkit for LLM outputs. Built-in evaluators for hallucination, toxicity, and relevance. Integrated with Phoenix observability platform.
+- [traceroot](https://github.com/traceroot-ai/traceroot) — **1.7K★.** Open-source tracing, LLM-judge detectors and dataset evals for AI agents. Self-hostable with Docker; traceroot Cloud has a free plan. Apache 2.0 core, with `ee/` directories under a separate enterprise license.
 
 ---
 
