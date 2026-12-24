@@ -448,6 +448,7 @@ Free tools for testing, managing, and optimizing prompts.
 - [OpenP](https://openp.ai/) — Open-source platform for prompt engineering and evaluation. Visual playground, dataset management, and experiment tracking. Apache 2.0.
 - [PromptScout](https://github.com/prompts-catalog/prompts) — Community-driven catalog of curated prompts for popular AI models. Free MIT licensed.
 - [Prompt Generator](https://trypromptgenerator.com) — Writes prompts in the syntax of the AI tool you pick (ChatGPT, Claude, Gemini, Midjourney, Nano Banana, Veo, Sora and more). Free tier: 10 prompts a day without an account, 20 with a free account, no credit card; paid plans add unlimited use.
+- [1sec.tools Prompt Token Counter](https://1sec.tools/tools/prompt-token-counter) — Free, no-login browser tool that counts characters, words, lines and estimated tokens in a pasted prompt live, then compares per-call and monthly API cost across 21 LLM models with prompt-caching savings. English, Korean and Japanese UI.
 
 ---
 
