@@ -483,6 +483,7 @@ Free, open datasets for training, fine-tuning, and evaluating models.
 - [No Robots (Hugging Face)](https://huggingface.co/datasets/HuggingFaceH4/no_robots) — 10k high-quality human-written instructions. Apache 2.0.
 - [MMLU / GSM8K](https://huggingface.co/datasets) — Standard benchmarks for evaluation.
 - [CodeAlchemy (IBM)](https://research.ibm.com/blog/code-alchemy-for-synthetic-code) — **Jul 2026.** ~1T tokens of synthetic code across 15 languages. Includes 1.3M code+execution-trace pairs. Permissive license.
+- [2026 Chrome AI Sidebars Benchmark Dataset](https://github.com/raidenkais-lab/free-ai-sidebar-chrome-extensions) - **Dec 2026.** Open dataset of 179 unpacked Chrome Web Store AI sidebar manifests (bundle sizes, Manifest V3 permissions, static `<all_urls>` script injection, and AI-crawler access) plus a 12-prompt fast-vs-reasoning evaluation rubric and zero-dependency Node.js MV3 audit CLI. CC-BY-4.0 / MIT. [Live Report](https://blueblox.global/benchmarks/chrome-ai-sidebars-2026)
 
 ---
 
