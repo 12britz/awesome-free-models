@@ -412,6 +412,7 @@ Model Context Protocol (MCP) servers that connect AI assistants to external tool
 - [LogBrew MCP](https://github.com/LogBrewCo/mcp) — Hosted MCP server for error tracking (`https://logbrew.co/mcp`, OAuth). AI assistants read issues, stack traces, logs, and traces from the projects you approve. Free tier with 100K errors and 50 GB of logs a month, no credit card needed. Apache 2.0.
 - [OpenRouter LLM Pricing MCP](https://github.com/theluckystrike/openrouter-llm-pricing-mcp) - Zero-key MCP server for querying live OpenRouter free and paid LLM pricing, context lengths, and model catalogs. MIT license.
 - [Frank AI Researcher MCP](https://github.com/nar-vardanyan/frank-mcp) - Remote MCP server and ChatGPT app for AI-moderated voice customer interviews. Free plan, no credit card required. MIT license.
+- [R7Lab MCP](https://github.com/R7lab/r7lab-mcp-actors) - Zero-signup Streamable-HTTP MCP server (`https://r7ai.xyz/mcp`) with 8 read-only tools for Chrome extension MV3 manifest audits, app store intel, GEO/AEO + PQC TLS checks, YC startups, and market spreads. Free tier: 15 calls/hr with no account or credit card required. MIT license (docs and configs).
 
 ---
 
