@@ -547,6 +547,7 @@ Free courses, books, and tutorials for learning AI and LLMs.
 - [Ollama Library](https://ollama.com/library) — Browse models available for one-command local setup.
 - [Free LLM API Hub](https://freellmapihub.com/) - Dated, sourced dataset of 60+ free-tier and trial-credit AI model APIs with no-card and commercial-use filters and a no-auth JSON API. [GitHub](https://github.com/pacocartones/free-llm-api-hub)
 - [NoctHost LLM Memory Calculator](https://nocthost.com/tools/llm-memory-calculator) - Free browser calculator for estimating RAM and VRAM by model, quantization, and context length. [GitHub](https://github.com/DanielChernov7/llm-memory-requirements)
+- [AI Tools Matchup](https://aitoolsmatchup.com/) — Free, no-signup comparisons of published free-tier limits, context windows, and API token/caching pricing across ChatGPT, Claude, Gemini, NotebookLM, Cursor, Windsurf, and Claude Code, with vendor source dates. [GitHub](https://github.com/egealp96/ai-and-saas-free-tier-benchmarks)
 
 ---
 
