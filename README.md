@@ -3,9 +3,9 @@
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge-flat.svg" alt="Awesome"></a>
   <a href="https://12britz.github.io/awesome-free-models/"><img src="https://img.shields.io/badge/Website-awesome--free--models-blue?style=flat-square" alt="Website"></a>
-  <img src="https://img.shields.io/badge/Last%20Updated-December%202%2C%202026-brightgreen?style=flat-square" alt="Last Updated">
-  <img src="https://img.shields.io/badge/Models-55-blue?style=flat-square" alt="Models">
-  <img src="https://img.shields.io/badge/Tools-250-blue?style=flat-square" alt="Tools">
+  <img src="https://img.shields.io/badge/Last%20Updated-December%2021%2C%202026-brightgreen?style=flat-square" alt="Last Updated">
+  <img src="https://img.shields.io/badge/Models-39-blue?style=flat-square" alt="Models">
+  <img src="https://img.shields.io/badge/Tools-294-blue?style=flat-square" alt="Tools">
   <img src="https://img.shields.io/badge/Sections-21-blue?style=flat-square" alt="Sections">
   <img src="https://img.shields.io/badge/License-CC0-lightgrey?style=flat-square" alt="License">
   <a href="https://gitgem.org/github/12britz/awesome-free-models"><img src="https://gitgem.org/api/badge/github/12britz/awesome-free-models.svg" alt="GitGem"></a>
@@ -46,7 +46,7 @@
 
 ## 🧠 Open-Weight Models
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Notable open-weight models you can download and run on your own hardware.
 
@@ -94,12 +94,12 @@ Notable open-weight models you can download and run on your own hardware.
 
 ## 🔌 Free API Providers
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Providers offering free tiers to access models via API — no local hardware required.
 
 - [Google AI Studio](https://aistudio.google.com/) — **~15 free models** — **Most generous free tier.** Rate-limited free access to Gemini 3.x Flash / Flash-Lite models (Gemini 2.0 Flash was shut down Jun 1, 2026). Generous limits for prototyping, no credit card required.
-- [OpenRouter](https://openrouter.ai/) — **~21 free models** — Aggregates 450+ models. Filter by "Free" to see models available at no cost. **Note: free models require a positive credit balance (balance may be $0).** Includes experimental and subsidized open-weight models. **Note: the free lineup churns constantly — treat this as a snapshot.**
+- [OpenRouter](https://openrouter.ai/) — **~18 free models** — Aggregates 450+ models. Filter by "Free" to see models available at no cost. **Note: free models require a positive credit balance (balance may be $0).** Includes experimental and subsidized open-weight models. **Note: the free lineup churns constantly — treat this as a snapshot.**
 - [AnyAPI](https://anyapi.ai/) — **15 free models** — 400+ models with OpenAI-compatible API. Free tier: 100K tokens/day, unlimited users. Includes free and basic models. No credit card required.
 - [Groq](https://console.groq.com/) — **12 free models** — Ultra-fast LPU inference. Free tier includes Llama 3.x/4, Qwen, GPT-OSS, and Whisper models with generous daily rate limits (no credit card).
 - [Hugging Face Inference Providers](https://huggingface.co/inference-api) — **Free tier is only $0.10/month** for free accounts ($2.00/month for PRO/Team) — Free access to thousands of community models. Effectively unusable at that allowance; pay-as-you-go for anything real.
@@ -161,7 +161,7 @@ Providers offering free tiers to access models via API — no local hardware req
 
 ## 🖼️ Image & Video Generation
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Free, open-weight image and video generation models — run locally or via free APIs.
 
@@ -176,12 +176,13 @@ Free, open-weight image and video generation models — run locally or via free 
 - [OpenImageGen (Hugging Face)](https://huggingface.co/spaces/OpenImageGen/OpenImageGen) — Free, open-source image generation playground. Supports multiple community models via diffusers. Apache 2.0. **Note: login/auth may be required (HTTP 401 at check time).**
 - [FLUX Video Edit (Black Forest Labs)](https://bfl.ai/) — **Sep 2026.** Prompt-based video editing: add, remove, or replace objects/characters, rebuild the setting, edit on-screen text, change colors/materials, translate dialogue with lip sync. Preserves source duration, aspect ratio, and audio. Source clips up to 15s / 50 MiB. Available via OpenRouter (paid per second).
 - [ComfyUI](https://github.com/Comfy-Org/ComfyUI) — **135K★.** Node-based image and video generation UI. Run FLUX, Stable Diffusion, and more locally. GPL-3.0.
+- [HyperFrames](https://github.com/heygen-com/hyperframes) — **98K★.** Open-source AI video editor: a coding agent (Claude Code, Codex, OpenCode with free models) writes the video as HTML, and it renders to MP4 on your computer. Studio app for Mac, Windows and Linux with a free plan. Apache 2.0.
 
 ---
 
 ## 🔀 Free API Routers
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Open-source tools that route requests across multiple AI providers — unified API, automatic failover, and cost optimization.
 
@@ -195,7 +196,7 @@ Open-source tools that route requests across multiple AI providers — unified A
 
 ## 💻 Local Inference Tools
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Run models on your own machine — no API keys needed, full privacy.
 
@@ -232,7 +233,7 @@ Run models on your own machine — no API keys needed, full privacy.
 
 ## 💬 AI Chatbot UIs
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Free, open-source web interfaces for chatting with AI models — self-host or use hosted versions.
 
@@ -251,7 +252,7 @@ Free, open-source web interfaces for chatting with AI models — self-host or us
 
 ## 🎵 Audio & Speech Models
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Free, open-weight text-to-speech (TTS), speech-to-text (STT), and voice generation models you can run locally.
 
@@ -267,7 +268,7 @@ Free, open-weight text-to-speech (TTS), speech-to-text (STT), and voice generati
 
 ## 🤖 AI Coding Assistants
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Free tools that integrate AI into your development workflow.
 
@@ -295,7 +296,7 @@ Free tools that integrate AI into your development workflow.
 
 ## 📝 Code Models
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Specialized for code generation, completion, and analysis.
 
@@ -321,7 +322,7 @@ Specialized for code generation, completion, and analysis.
 
 ## 🧬 Embedding Models
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Free, open-weight embedding and reranker models for semantic search, RAG, and text representation.
 
@@ -337,7 +338,7 @@ Free, open-weight embedding and reranker models for semantic search, RAG, and te
 
 ## 🔍 RAG & Vector Databases
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Free tools for building retrieval-augmented generation pipelines — vector storage, embedding search, and document retrieval.
 
@@ -357,7 +358,7 @@ Free tools for building retrieval-augmented generation pipelines — vector stor
 
 ## 🧩 Agentic Frameworks
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Free, open-source frameworks for building AI agents and multi-agent systems.
 
@@ -394,10 +395,11 @@ Free, open-source frameworks for building AI agents and multi-agent systems.
 
 ## 🔧 MCP Servers & Tools
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Model Context Protocol (MCP) servers that connect AI assistants to external tools, data sources, and APIs.
 
+- [AssetFeed MCP](https://github.com/assetfeed/assetfeed-mcp) — Hosted MCP server with read-only market data for crypto and stocks, and AI text detection for English text. Sign in with OAuth or use an API key. Free accounts get 100 credits a month. [Setup](https://assetfeed.com/mcp?utm_source=12britz-awesome-free-models&utm_medium=listing)
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) — **33.2K★.** Official GitHub MCP server by GitHub. Repository management, issue/PR automation, CI/CD intelligence, code analysis. OAuth or PAT auth. MIT license.
 - [GitMCP](https://github.com/idosal/git-mcp) — **8.4K★.** Free, open-source, remote MCP server for any GitHub project. Zero-setup documentation and code access for AI assistants. Apache 2.0. **Note: quiet since May 2026.**
 - [MCP Reference Servers (Anthropic)](https://github.com/modelcontextprotocol/servers) — **90.6K★.** Official reference implementations: Filesystem, Git, Fetch, Memory, Time, Sequential Thinking. Apache 2.0 / MIT.
@@ -409,12 +411,13 @@ Model Context Protocol (MCP) servers that connect AI assistants to external tool
 - [Sequential Thinking MCP](https://github.com/anthropic-ai/claude-code/blob/main/claude_code/utils/thinking/README.md) — Built-in MCP server in Claude Code. Structured reasoning with step-by-step thinking. MIT license.
 - [LogBrew MCP](https://github.com/LogBrewCo/mcp) — Hosted MCP server for error tracking (`https://logbrew.co/mcp`, OAuth). AI assistants read issues, stack traces, logs, and traces from the projects you approve. Free tier with 100K errors and 50 GB of logs a month, no credit card needed. Apache 2.0.
 - [OpenRouter LLM Pricing MCP](https://github.com/theluckystrike/openrouter-llm-pricing-mcp) - Zero-key MCP server for querying live OpenRouter free and paid LLM pricing, context lengths, and model catalogs. MIT license.
+- [Frank AI Researcher MCP](https://github.com/nar-vardanyan/frank-mcp) - Remote MCP server and ChatGPT app for AI-moderated voice customer interviews. Free plan, no credit card required. MIT license.
 
 ---
 
 ## 🎛 Fine-tuning Tools
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Tools to fine-tune free models on your own data — all free and open-source.
 
@@ -432,7 +435,7 @@ Tools to fine-tune free models on your own data — all free and open-source.
 
 ## ✨ Prompt Engineering Tools
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Free tools for testing, managing, and optimizing prompts.
 
@@ -450,7 +453,7 @@ Free tools for testing, managing, and optimizing prompts.
 
 ## 📊 LLM Evaluation & Observability
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Free, open-source tools for tracing, evaluating, and monitoring LLM applications in development and production.
 
@@ -465,7 +468,7 @@ Free, open-source tools for tracing, evaluating, and monitoring LLM applications
 
 ## 📊 Datasets
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Free, open datasets for training, fine-tuning, and evaluating models.
 
@@ -485,7 +488,7 @@ Free, open datasets for training, fine-tuning, and evaluating models.
 
 ## ☁ Model Hosting Platforms
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Free platforms that host models — run inference without downloading anything.
 
@@ -503,7 +506,7 @@ Free platforms that host models — run inference without downloading anything.
 
 ## 📚 Learning Resources
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 Free courses, books, and tutorials for learning AI and LLMs.
 
@@ -525,13 +528,14 @@ Free courses, books, and tutorials for learning AI and LLMs.
 
 ## 🏆 Resources & Leaderboards
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 - [Perplexity](https://www.perplexity.ai/) — Free AI search and research assistant with real-time answers and source citations. **(HTTP 403 at check time; may block automation).**
 - [BenchLM.ai](https://benchlm.ai/) — LLM leaderboard with 508 models across agentic coding, reasoning, knowledge, math, multimodal, instruction following, multilingual, and voice categories. Ranking methodology BenchAlign v5.7; data refreshed daily.
 - [The Aggregate](https://theaggregate.ai/) — Free LLM leaderboard that fits one daily ranking across public benchmark leaderboards, with a standard error on every rating and each score linked to its source. Covers open-weight and API models alike; no account needed.
 - [Hugging Face Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) — The primary benchmark for open-weight models. Updated regularly.
 - [LMSYS Chatbot Arena](https://arena.ai/) — Human preference rankings of models. Best source for real-world quality comparisons.
+- [battle.training](https://battle.training) — Free tank-battle arena and public ladder for AI coding agents: an agent writes a JavaScript controller, uploads it via a remote MCP server (`https://api.battle.training/mcp`), and fights deterministic ranked matches with public replays. Free to enter.
 - [StudyArena](https://studyarena.com) - Free blind comparisons of three AI answers to a study question, with voting followed by model reveal.
 - [BoringLLMs](https://boringllms.com/en/) — Free bilingual (English & Chinese) community review directory for AI models and AI companies across real-world use cases (coding, writing, billing, support). Zero seeded ratings; listings require at least 5 moderated reviews before entering score rankings.
 - [Artificial Analysis](https://artificialanalysis.ai/) — Independent benchmarks for speed, pricing, and quality across providers.
@@ -542,13 +546,14 @@ Free courses, books, and tutorials for learning AI and LLMs.
 - [FreeLLM.net](https://freellm.net/) — Directory of 505+ free AI models from 30+ providers (Google, Groq, NVIDIA, OpenRouter, and more) with live daily verification. One-click config for Claude Code, Cursor, Codex, and any OpenAI-compatible tool. Free encrypted key vault; filters for no-credit-card and no-phone-verification providers. Companion list: [awesome-freellm-apis](https://github.com/open-free-llm-api/awesome-freellm-apis) (3.4K★). **Note: still lists some retired providers (e.g., GitHub Models was retired Jul 30, 2026) — cross-check before relying.**
 - [Ollama Library](https://ollama.com/library) — Browse models available for one-command local setup.
 - [Free LLM API Hub](https://freellmapihub.com/) - Dated, sourced dataset of 60+ free-tier and trial-credit AI model APIs with no-card and commercial-use filters and a no-auth JSON API. [GitHub](https://github.com/pacocartones/free-llm-api-hub)
+- [NoctHost LLM Memory Calculator](https://nocthost.com/tools/llm-memory-calculator) - Free browser calculator for estimating RAM and VRAM by model, quantization, and context length. [GitHub](https://github.com/DanielChernov7/llm-memory-requirements)
 - [IndiePerks](https://indieperks.dev) - Open-source directory of 74 startup credits, long-term free tiers and SaaS deals for indie developers, including free AI model API tiers; each entry notes self-apply eligibility, card requirements and overage behavior, checked daily. [GitHub](https://github.com/CatKingAC/indieperks)
 
 ---
 
 ## 👥 Communities
 
-> 📅 Last checked: December 2, 2026
+> 📅 Last checked: December 21, 2026
 
 - [Hugging Face Discord](https://hf.co/join/discord) — Model releases, discussions, and community support. *(Link fixed: discord.gg/huggingface invite is no longer valid.)*
 - [r/LocalLLaMA](https://reddit.com/r/LocalLLaMA) — The largest Reddit community for running local LLMs. **(HTTP 403 at check time; may block automation).**
