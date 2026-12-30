@@ -192,6 +192,7 @@ Open-source tools that route requests across multiple AI providers — unified A
 - [Portkey AI Gateway](https://portkey.ai/) — Production guardrails and routing for AI apps. Hybrid open-source (community) and managed (enterprise) tiers. [GitHub](https://github.com/Portkey-AI/gateway)
 
 - [FreeAIapikey](https://freeaiapikey.com) — **100K free tokens daily** — OpenAI-compatible gateway with GPT-5.5, GPT-5.6 Sol, GPT-6 Sol, GPT-6 Astra, Claude Opus 4.7/4.8/5/5.5, and Sonnet 5. No credit card, 9 models. [$2 free credit on signup](https://freeaiapikey.com/dashboard).
+- [MartLLM](https://martllm.com/) — OpenAI-compatible gateway over 340+ chat, image, video, music and speech models with per-call USD pricing. No free tier; prepaid credit from $5, and a `quote` call prices a request before it runs so a budget ceiling can refuse it. MIT SDK, `npx martllm mcp` for the hosted MCP server. [GitHub](https://github.com/AL-Global-Org/martllm)
 ---
 
 ## 💻 Local Inference Tools
