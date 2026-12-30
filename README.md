@@ -413,6 +413,7 @@ Model Context Protocol (MCP) servers that connect AI assistants to external tool
 - [OpenRouter LLM Pricing MCP](https://github.com/theluckystrike/openrouter-llm-pricing-mcp) - Zero-key MCP server for querying live OpenRouter free and paid LLM pricing, context lengths, and model catalogs. MIT license.
 - [Frank AI Researcher MCP](https://github.com/nar-vardanyan/frank-mcp) - Remote MCP server and ChatGPT app for AI-moderated voice customer interviews. Free plan, no credit card required. MIT license.
 - [Appcanto MCP](https://appcanto.com/en) - Hosted Streamable HTTP MCP server (`https://api.appcanto.com/mcp`, Personal Bearer token auth) with 21 tools (12 read-only Finance and 9 workspace Admin) to query mobile app revenue, downloads, and payouts across App Store Connect, Google Play, AdMob, AdSense, and GA4. Free tier for 1 app with no credit card required, plus free no-signup payout calendar and store fee calculator. [GitHub](https://github.com/Younkyum/appcanto-mcp)
+- [QuorumProof Verify & MCP](https://github.com/Quorum-Proof/quorumproof-verify) - Offline Python 3.10+ CLI and local stdio MCP server for .NET vs SQL Server decimal rounding tie-outs, link-safe `MANIFEST.sha256` and Ed25519 evidence verification, and multiset row reconciliation, paired with a free, no-signup read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`). MIT license.
 
 ---
 
