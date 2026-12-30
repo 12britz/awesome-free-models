@@ -548,6 +548,7 @@ Free courses, books, and tutorials for learning AI and LLMs.
 - [Ollama Library](https://ollama.com/library) — Browse models available for one-command local setup.
 - [Free LLM API Hub](https://freellmapihub.com/) - Dated, sourced dataset of 60+ free-tier and trial-credit AI model APIs with no-card and commercial-use filters and a no-auth JSON API. [GitHub](https://github.com/pacocartones/free-llm-api-hub)
 - [NoctHost LLM Memory Calculator](https://nocthost.com/tools/llm-memory-calculator) - Free browser calculator for estimating RAM and VRAM by model, quantization, and context length. [GitHub](https://github.com/DanielChernov7/llm-memory-requirements)
+- [IndiePerks](https://indieperks.dev) - Open-source directory of 74 startup credits, long-term free tiers and SaaS deals for indie developers, including free AI model API tiers; each entry notes self-apply eligibility, card requirements and overage behavior, checked daily. [GitHub](https://github.com/CatKingAC/indieperks)
 
 ---
 
