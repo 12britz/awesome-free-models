@@ -190,6 +190,7 @@ Open-source tools that route requests across multiple AI providers — unified A
 - [OmniRoute](https://omniroute.online/) — Full-stack AI gateway with 250+ providers, 90+ free. TypeScript, runs on Web/Desktop/Android. Prompt compression, 3-level proxy for geo restrictions. [GitHub](https://github.com/diegosouzapw/OmniRoute)
 - [LiteLLM](https://litellm.ai/) — Python-based proxy unifying 100+ LLMs behind a single API. Spend tracking, virtual keys, production-ready. MIT license. [GitHub](https://github.com/BerriAI/litellm)
 - [Portkey AI Gateway](https://portkey.ai/) — Production guardrails and routing for AI apps. Hybrid open-source (community) and managed (enterprise) tiers. [GitHub](https://github.com/Portkey-AI/gateway)
+- [free-llm-proxy-router](https://github.com/kaiser-data/free-llm-proxy-router) — Self-hosted Go proxy for the free tiers of 13 providers (Groq, Gemini, OpenRouter, Cerebras, NVIDIA and more) behind one OpenAI-compatible endpoint. Moves to the next free model on a rate limit; the model list is rescanned weekly. One binary of about 9 MB, no database, runs on a Raspberry Pi Zero 2 W. Uses your own API keys. MIT license. [GitHub](https://github.com/kaiser-data/free-llm-proxy-router)
 
 - [FreeAIapikey](https://freeaiapikey.com) — **100K free tokens daily** — OpenAI-compatible gateway with GPT-5.5, GPT-5.6 Sol, GPT-6 Sol, GPT-6 Astra, Claude Opus 4.7/4.8/5/5.5, and Sonnet 5. No credit card, 9 models. [$2 free credit on signup](https://freeaiapikey.com/dashboard).
 ---
