@@ -430,7 +430,7 @@ Tools to fine-tune free models on your own data — all free and open-source.
 - [Ludwig (Predibase)](https://ludwig.ai/) — Declarative ML framework. Fine-tune models with a simple config file. [GitHub](https://github.com/ludwig-ai/ludwig)
 - [ColabFold](https://github.com/sokrypton/ColabFold) — Protein folding and structure prediction fine-tuning on Google Colab. Supports AlphaFold2 and variants. MIT license.
 - [PEFT (Hugging Face)](https://github.com/huggingface/peft) — Parameter-Efficient Fine-Tuning library. LoRA, AdaLoRA, IA3, QLoRA adapters for efficient model adaptation. Apache 2.0.
-- [DeepSpeed-Chat](https://github.com/microsoft/DeepSpeed-Chat) — Fine-tune ChatGPT-like models on a single GPU. Includes RLHF training pipeline. MIT license.
+- [DeepSpeed-Chat](https://github.com/deepspeedai/DeepSpeedExamples/tree/master/applications/DeepSpeed-Chat) — Fine-tune ChatGPT-like models on a single GPU. Includes RLHF training pipeline. Apache 2.0.
 
 ---
 
@@ -478,10 +478,11 @@ Free, open datasets for training, fine-tuning, and evaluating models.
 - [The Stack v2 (BigCode)](https://huggingface.co/datasets/bigcode/the-stack-v2) — Large-scale code dataset covering 619 programming languages. Permissive license.
 - [FineWeb (Hugging Face)](https://huggingface.co/datasets/HuggingFaceFW/fineweb) — High-quality web dataset for LLM pre-training. 15T tokens.
 - [Dolly (Databricks)](https://huggingface.co/datasets/databricks/databricks-dolly-15k) — 15k instruction-response pairs for fine-tuning. CC-BY-SA.
-- [OpenAssistant Conversations](https://huggingface.co/datasets/OpenAssistant/oasst1) — 160k human-generated assistant conversations. Apache 2.0.
+- [OpenAssistant Conversations](https://huggingface.co/datasets/OpenAssistant/oasst1) — 161k human-written messages in about 10,000 annotated conversation trees. Apache 2.0.
 - [ShareGPT (RyokoAI)](https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered) — Real user-ChatGPT conversations for fine-tuning.
 - [UltraChat (Sean C.)](https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k) — 200k multi-turn conversations synthesized by ChatGPT.
-- [No Robots (Hugging Face)](https://huggingface.co/datasets/HuggingFaceH4/no_robots) — 10k high-quality human-written instructions. Apache 2.0.
+- [No Robots (Hugging Face)](https://huggingface.co/datasets/HuggingFaceH4/no_robots) — 10k high-quality human-written instructions. CC BY-NC 4.0 (non-commercial).
+- [Awesome Conversation Datasets](https://github.com/thehumanintelligence/awesome-conversation-datasets) — 69 text and audio conversation datasets, with licence and commercial use checked at each source. CC0.
 - [MMLU / GSM8K](https://huggingface.co/datasets) — Standard benchmarks for evaluation.
 - [CodeAlchemy (IBM)](https://research.ibm.com/blog/code-alchemy-for-synthetic-code) — **Jul 2026.** ~1T tokens of synthetic code across 15 languages. Includes 1.3M code+execution-trace pairs. Permissive license.
 
