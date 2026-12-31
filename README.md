@@ -413,6 +413,7 @@ Model Context Protocol (MCP) servers that connect AI assistants to external tool
 - [OpenRouter LLM Pricing MCP](https://github.com/theluckystrike/openrouter-llm-pricing-mcp) - Zero-key MCP server for querying live OpenRouter free and paid LLM pricing, context lengths, and model catalogs. MIT license.
 - [Frank AI Researcher MCP](https://github.com/nar-vardanyan/frank-mcp) - Remote MCP server and ChatGPT app for AI-moderated voice customer interviews. Free plan, no credit card required. MIT license.
 - [Appcanto MCP](https://appcanto.com/en) - Hosted Streamable HTTP MCP server (`https://api.appcanto.com/mcp`, Personal Bearer token auth) with 21 tools (12 read-only Finance and 9 workspace Admin) to query mobile app revenue, downloads, and payouts across App Store Connect, Google Play, AdMob, AdSense, and GA4. Free tier for 1 app with no credit card required, plus free no-signup payout calendar and store fee calculator. [GitHub](https://github.com/Younkyum/appcanto-mcp)
+- [NuboTrip Global Visa & Travel MCP](https://nubotrip.com/) - Zero-auth read-only Streamable HTTP remote MCP server (`https://nubotrip.com/mcp`) and open travel dossier JSON API (`https://nubotrip.com/api/public/travel-dossier.json`) covering bilateral visa/arrival-card rules (11 passports x 14 destinations), carrier roaming vs 5G eSIM benchmarks, customs/plugs/SOS kits, and EU261/UK261 flight compensation. Official MCP Registry (`io.github.YANW-RGB/nubotrip`). MIT / CC-BY-4.0. [GitHub](https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp)
 
 ---
 
