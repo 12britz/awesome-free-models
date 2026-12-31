@@ -43,6 +43,7 @@
 - [👥 Communities](#-communities) — Discord servers, subreddits, and forums for discussion
 
 ---
+- [Zhongzhuancha](https://zhongzhuancha.com/transit) — Free, no-signup AI API relay availability tracker (72h real-call probes across 30+ relays), free-token directory (`/free-tokens`), and open-source protocol audit CLI. [GitHub](https://github.com/abcabc354/zhongzhuancha-relay-audit)
 
 ## 🧠 Open-Weight Models
 
