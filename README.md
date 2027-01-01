@@ -548,6 +548,7 @@ Free courses, books, and tutorials for learning AI and LLMs.
 - [Ollama Library](https://ollama.com/library) — Browse models available for one-command local setup.
 - [Free LLM API Hub](https://freellmapihub.com/) - Dated, sourced dataset of 60+ free-tier and trial-credit AI model APIs with no-card and commercial-use filters and a no-auth JSON API. [GitHub](https://github.com/pacocartones/free-llm-api-hub)
 - [NoctHost LLM Memory Calculator](https://nocthost.com/tools/llm-memory-calculator) - Free browser calculator for estimating RAM and VRAM by model, quantization, and context length. [GitHub](https://github.com/DanielChernov7/llm-memory-requirements)
+- [ToolRadars API Cost Calculator](https://toolradars.com/en/tools/ai-cost/) - Estimate the cost of moving a workload beyond a free API allowance using separate input and output rates and a request count.
 
 ---
 
