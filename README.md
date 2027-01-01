@@ -413,6 +413,7 @@ Model Context Protocol (MCP) servers that connect AI assistants to external tool
 - [OpenRouter LLM Pricing MCP](https://github.com/theluckystrike/openrouter-llm-pricing-mcp) - Zero-key MCP server for querying live OpenRouter free and paid LLM pricing, context lengths, and model catalogs. MIT license.
 - [Frank AI Researcher MCP](https://github.com/nar-vardanyan/frank-mcp) - Remote MCP server and ChatGPT app for AI-moderated voice customer interviews. Free plan, no credit card required. MIT license.
 - [Appcanto MCP](https://appcanto.com/en) - Hosted Streamable HTTP MCP server (`https://api.appcanto.com/mcp`, Personal Bearer token auth) with 21 tools (12 read-only Finance and 9 workspace Admin) to query mobile app revenue, downloads, and payouts across App Store Connect, Google Play, AdMob, AdSense, and GA4. Free tier for 1 app with no credit card required, plus free no-signup payout calendar and store fee calculator. [GitHub](https://github.com/Younkyum/appcanto-mcp)
+- [ChronoVM MCP](https://chronovm.com/docs/mcp) - Hosted Streamable HTTP MCP server (`https://chronovm.com/mcp`) for bare-metal AMD Zen 5 Linux KVM microVM sandboxes with 16 tools (5 zero-auth free tools including instant `$0.25` agent trial minting & live Wasm/swarm merge playgrounds, plus `$5` free no-card starter credit via GitHub OAuth) and 39 resources. [GitHub](https://github.com/apenugon/chronovm)
 
 ---
 
